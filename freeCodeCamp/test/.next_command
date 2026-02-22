@@ -191,3 +191,7 @@ find -name images
 mv header.png client/assets/images
 find -name header.png
 find -name footer.jpeg
+ls --color=auto
+move /images/footer.jpeg client/assets/images
+mv /images/footer.jpeg client/assets/images
+mv images/footer.jpeg client/assets/images

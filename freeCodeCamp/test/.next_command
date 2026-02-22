@@ -143,3 +143,6 @@ find -name index.html
 find -name styles.css
 find -folder src
 find -name src
+find website
+ls --color=auto
+find

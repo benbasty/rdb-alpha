@@ -153,3 +153,10 @@ cd assets
 mkdir images
 cd images
 touch background.jpg
+cd ../..
+cd ..
+cd assets
+cd client
+cd assets
+cd images
+cd ../../..

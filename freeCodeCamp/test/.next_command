@@ -147,3 +147,5 @@ find website
 ls --color=auto
 find
 cd client
+cd assets
+mkdir assets

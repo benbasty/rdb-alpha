@@ -195,3 +195,4 @@ ls --color=auto
 move /images/footer.jpeg client/assets/images
 mv /images/footer.jpeg client/assets/images
 mv images/footer.jpeg client/assets/images
+find

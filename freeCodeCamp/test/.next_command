@@ -162,3 +162,11 @@ cd images
 cd ../../..
 cd images
 ls --color=auto
+mv header.png ../website
+ls --color=auto
+cd ..
+ls --color=auto
+cd website
+mv website header.png
+ls --color=auto
+mv header.png /website/images

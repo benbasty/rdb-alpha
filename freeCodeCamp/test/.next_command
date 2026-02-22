@@ -72,3 +72,4 @@ ls --color=auto
 clr
 clear
 mkdir website
+ls --color=auto

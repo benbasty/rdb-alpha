@@ -203,3 +203,5 @@ ls --color=auto
 mkdir client/assets/icons
 mv CodeAlly.svg client/assets/icons
 find
+move CodeRoad.svg client/assets/icons
+mv CodeRoad.svg client/assets/icons

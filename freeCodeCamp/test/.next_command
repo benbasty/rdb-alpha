@@ -170,3 +170,5 @@ cd website
 mv website header.png
 ls --color=auto
 mv header.png /website/images
+cd images
+ls --color=auto
